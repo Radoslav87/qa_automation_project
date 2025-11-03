@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="API Suite" verbose="1" parallel="false">
+
+    <test name="Reqres API Tests">
+        <classes>
+            <class name="com.reqres.api.PostCreateUserTest"/>
+        </classes>
+    </test>
+
+</suite>

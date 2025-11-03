@@ -1,0 +1,24 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="UI - Test" verbose="1" parallel="none">
+
+    <!-- Chrome on TEST -->
+    <test name="PracticeForm - Test - Chrome">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="baseUrl" value="https://demoqa.com/automation-practice-form"/>
+        <parameter name="headless" value="false"/>
+        <classes>
+            <class name="com.reqres.ui.PracticeFormTests"/>
+        </classes>
+    </test>
+
+    <!-- Firefox on TEST -->
+    <test name="PracticeForm - Test - Firefox">
+        <parameter name="browser" value="firefox"/>
+        <parameter name="baseUrl" value="https://demoqa.com/automation-practice-form"/>
+        <parameter name="headless" value="false"/>
+        <classes>
+            <class name="com.reqres.ui.PracticeFormTests"/>
+        </classes>
+    </test>
+
+</suite>
